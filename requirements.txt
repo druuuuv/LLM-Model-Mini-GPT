@@ -1,0 +1,14 @@
+# GPT-From-Scratch — Python Dependencies
+# =========================================
+# Core ML Framework
+torch>=2.0.0
+
+# Tokenizer (Hugging Face)
+transformers>=4.30.0
+
+# Web API Framework
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+
+# Data Validation
+pydantic>=2.0.0
